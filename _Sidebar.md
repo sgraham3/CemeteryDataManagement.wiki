@@ -1,7 +1,7 @@
   * [Home](https://github.com/sgraham3/CemeteryDataManagement/wiki)
   * ###  Getting-Started
       * [Understanding Cemetery Data Management](https://github.com/sgraham3/CemeteryDataManagement/wiki/Understanding-Cemetery-Data-Management)
-      * [Update Cemetery Data Management data sources](https://github.com/sgraham3/CemeteryDataManagement/wiki/Getting-Started)
+      * [Update Cemetery Data Management data sources](https://github.com/sgraham3/CemeteryDataManagement/wiki/Update-Cemetery-Data-Management-Data-Sources)
       * [Add reference layers (optional)](https://github.com/sgraham3/CemeteryDataManagement/wiki/Getting-Started)
   * ###  Create Cemetery Data
       * [Cemeteries](https://github.com/sgraham3/CemeteryDataManagement/wiki/Getting-Started)
