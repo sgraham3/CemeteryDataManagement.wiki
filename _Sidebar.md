@@ -1,8 +1,8 @@
   * [Home](https://github.com/sgraham3/CemeteryDataManagement/wiki)
-  * [Usage](https://github.com/sgraham3/CemeteryDataManagement/wiki/Getting-Started)
-    * [Getting-Started](https://github.com/sgraham3/CemeteryDataManagement/wiki/Getting-Started)
+  * [Getting-Started](https://github.com/sgraham3/CemeteryDataManagement/wiki/Getting-Started)
       * [Understanding Cemetery Data Management](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Init-mode)
-    * [Command line modifiers](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+      * [Update Cemetery Data Management data sources](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
+      * [Add reference layers (optional)](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Usage%3A-Command-line-modifiers)
   * [Roadmap](https://github.com/adriantanasa/github-wiki-sidebar/wiki/Roadmap)
 
 
