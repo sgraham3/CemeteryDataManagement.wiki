@@ -15,3 +15,6 @@
       * [Blocks](https://github.com/sgraham3/CemeteryDataManagement/wiki/LCD_Blocks)
       * [Lots](https://github.com/sgraham3/CemeteryDataManagement/wiki/LCD_Lots)
       * [Garvesites](https://github.com/sgraham3/CemeteryDataManagement/wiki/LCD_Gravesites)
+  * ###  Load Burial and Ownership Information
+      * [Burials](https://github.com/sgraham3/CemeteryDataManagement/wiki/Burials)
+      * [Owners](https://github.com/sgraham3/CemeteryDataManagement/wiki/Owners)
