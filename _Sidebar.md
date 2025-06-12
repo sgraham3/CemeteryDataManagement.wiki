@@ -4,4 +4,10 @@
       * [Update Cemetery Data Management data sources](https://github.com/sgraham3/CemeteryDataManagement/wiki/Getting-Started)
       * [Add reference layers (optional)](https://github.com/sgraham3/CemeteryDataManagement/wiki/Getting-Started)
   * [Create Cemetery Data]
+      * [Cemeteries](https://github.com/sgraham3/CemeteryDataManagement/wiki/Getting-Started)
+      * [Sections](https://github.com/sgraham3/CemeteryDataManagement/wiki/Getting-Started)
+      * [Blocks](https://github.com/sgraham3/CemeteryDataManagement/wiki/Getting-Started)
+      * [Lots](https://github.com/sgraham3/CemeteryDataManagement/wiki/Getting-Started)
+      * [Garvesites](https://github.com/sgraham3/CemeteryDataManagement/wiki/Getting-Started)
+
 
