@@ -11,8 +11,9 @@ To add a new cemetery, complete the following steps:
 3. Repeat until all cemeteries have been added to the map.
 
 4. Save your edits.
-
+```
 ### Update cemetery attributes
+```
 To update cemetery attributes, complete the following steps:
 
 1. Select the cemeteries you want to update.

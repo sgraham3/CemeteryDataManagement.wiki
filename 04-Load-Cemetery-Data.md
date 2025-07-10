@@ -1,6 +1,6 @@
-# Load-Cemetery-Data
+# Load Cemetery Data
 Loading existing GIS data into the layers provided.
-### Cemeteries
+## Cemeteries
 Load your cemeteries into the Cemeteries layer and update key attributes.
 ### Load cemeteries
 ```
@@ -29,7 +29,7 @@ To update cemetery attributes, complete the following steps:
 7. Save your edits.
 ```
 
-### Sections
+## Sections
 Load your sections into the Sections layer and update key attributes.
 ### Load sections
 ```
@@ -74,7 +74,7 @@ To update section attributes, complete the following steps:
 6. Save your edits.
 
 ```
-### Blocks
+## Blocks
 Load your blocks into the Blocks layer and update key attributes.
 ### Load blocks
 ```
@@ -121,7 +121,7 @@ To update block attributes, complete the following steps:
 6. Save your edits.
 ```
 
-### Lots
+## Lots
 Load your lots into the Lots layer and update key attributes.
 ### Load lots
 ```
@@ -168,7 +168,7 @@ To update lot attributes, complete the following steps:
 6. Save your edits.
 ```
 
-### Gravesites
+## Gravesites
 Load your gravesites into the Gravesites layer and update key attributes.
 ### Load gravesites
 ```

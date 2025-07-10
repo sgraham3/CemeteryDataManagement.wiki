@@ -1,8 +1,8 @@
-# Load-Burial-and-Ownership-Information
+# Load Burial and Ownership Information
 Load burial and ownership information into the layers provided.
 ## Burials
 Load your burial information into the Burials table and update key attributes.
-## Load burials
+### Load burials
 ```
 Use the Append tool to load your data into the table.
 
