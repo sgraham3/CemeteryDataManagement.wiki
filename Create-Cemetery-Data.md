@@ -48,6 +48,7 @@ Sunday: Su
 ## Sections
 Add new cemetery sections to the map and update key attributes.
 ### Create sections
+```
 To create cemetery sections, complete the following steps:
 
 1. Select the Sections feature template.
@@ -71,7 +72,9 @@ To populate cemetery names and facility IDs on each section, complete the follow
 5. Repeat for each section.
 
 6. Save your edits.
+```
 ### Assign section IDs
+```
 The Sequential Numbering tool can be used to assign a sequential ID to an area.
 
 To assign sequential section IDs, complete the following steps:
@@ -87,10 +90,11 @@ To assign sequential section IDs, complete the following steps:
 5. Click the map to end the line and stop sketching. To finish the sketch, double-click or right-click and select Finish Sketch (F2).
 
 6. Save your edits.
-
+```
 ## Blocks
 Add new cemetery blocks to the map and update key attributes.
 ### Create blocks from sections
+```
 Blocks are typically subdivisions of cemetery sections.
 
 To use section boundaries as a starting point for new cemetery blocks, complete the following steps:
@@ -110,7 +114,9 @@ To use section boundaries as a starting point for new cemetery blocks, complete 
 6. Toggle off the Sections layer visibility.
 
 7. Save your edits.
+```
 ### Split blocks
+```
 The Split tool can be used to split blocks into two or more features. For more info on the Split tool, click here.
 
 To split a block, complete the following:
@@ -124,7 +130,9 @@ Note: By default, the line tool is automatically active. To draw a curvilinear l
 3. To finish the line and split the block, click Finish (F2).
 
 4. Once you have finished splitting the block features, save your edits.
+```
 ### Divide blocks
+```
 The Divide tool can be used to divide blocks into multiple features comprising equal areas, proportional areas, or equal widths. For more info on the Divide tool, click here.
 
 To divide a block, complete the following steps:
@@ -142,8 +150,9 @@ To divide a block, complete the following steps:
 6. Review your settings and click Divide.
 
 7. Save your edits.
-
+```
 ### Assign block IDs
+```
 The Sequential Numbering tool can be used to assign a sequential ID to an area.
 
 To assign sequential block IDs, complete the following steps:
@@ -159,10 +168,11 @@ To assign sequential block IDs, complete the following steps:
 5. Click the map to end the line and stop sketching. To finish the sketch, double-click or right-click and select Finish Sketch (F2).
 
 6. Save your edits.
-
+```
 ## Lots
 Add new cemetery lots to the map and update key attributes.
 ### Create lots from blocks
+```
 Lots are typically subdivisions of cemetery blocks.
 
 To use block boundaries as a starting point for creating lots, complete the following steps:
@@ -182,7 +192,9 @@ To use block boundaries as a starting point for creating lots, complete the foll
 6. Toggle off the Blocks layer visibility.
 
 6. Save your edits.
+```
 ### Split lots
+```
 The Split tool can be used to split lots into two or more features. For more info on the Split tool, click here.
 
 To split a lot, complete the following:
@@ -196,7 +208,9 @@ Note: By default, the line tool is automatically active. To draw a curvilinear l
 3. To finish the line and split the lot, click Finish (F2).
 
 4. Once you have finished splitting the lot features, save your edits
+```
 ### Divide lots
+```
 The Divide tool can be used to divide lots into multiple features comprising equal areas, proportional areas, or equal widths. For more info on the Divide tool, click here.
 
 To divide a lot, complete the following steps:
@@ -214,8 +228,9 @@ To divide a lot, complete the following steps:
 6. Review your settings and click Divide.
 
 7. Save your edits.
-
+```
 ### Assign lot IDs
+```
 The Sequential Numbering tool can be used to assign a sequential ID to an area.
 
 To assign sequential lot IDs, complete the following steps:
@@ -231,9 +246,11 @@ To assign sequential lot IDs, complete the following steps:
 5. Click the map to end the line and stop sketching. To finish the sketch, double-click or right-click and select Finish Sketch (F2).
 
 6. Save your edits.
+```
 ## Gravesites
 Add new cemetery gravesites to the map and update key attributes.
 ### Create gravesites from lots
+```
 Gravesites are typically subdivisions of cemetery lots.
 
 To use lot boundaries as a starting point for creating gravesites, complete the following steps:
@@ -253,7 +270,9 @@ To use lot boundaries as a starting point for creating gravesites, complete the 
 6. Toggle off the Lots layer visibility.
 
 6. Save your edits.
+```
 ### Split gravesites
+```
 The Split tool can be used to split gravesites into two or more features. For more info on the Split tool, click here.
 
 To split a gravesite, complete the following:
@@ -267,7 +286,9 @@ Note: By default, the line tool is automatically active. To draw a curvilinear l
 3. To finish the line and split the gravesite, click Finish (F2).
 
 4. Once you have finished splitting the gravesite features, save your edits.
+```
 ### Divide gravesites
+```
 The Divide tool can be used to divide gravesites into multiple features comprising equal areas, proportional areas, or equal widths. For more info on the Divide tool, click here.
 
 To divide a gravesite, complete the following steps:
@@ -285,8 +306,9 @@ To divide a gravesite, complete the following steps:
 6. Review your settings and click Divide.
 
 7. Save your edits.
-
+```
 ### Assign grave IDs
+```
 The Sequential Numbering tool can be used to assign a sequential ID to an area.
 
 To assign sequential gravesite IDs, complete the following steps:
@@ -304,7 +326,9 @@ To assign sequential gravesite IDs, complete the following steps:
 Note: The gravesites will not be labeled after running the sequential numbering tool. To confirm the numbering was successful, open the Gravesites attribute table.
 
 6. Save your edits.
+```
 ### Calculate unique gravesite IDs
+```
 The gravesite ID is a unique identifier for an individual gravesite. By default, the gravesite ID sequence used is:
 
 {Facility ID}-{Section ID}-{Block ID}-{Lot ID}-{Grave ID}
@@ -316,7 +340,9 @@ To calculate gravesite IDs, complete the following steps:
 2. Optionally, modify the default Arcade expression for the gravesite ID sequence.
 
 3. Click Run.
+```
 ### Update gravesite attributes
+```
 To update gravesite attributes, complete the following steps:
 
 1. Select the gravesite you want to update.
@@ -332,3 +358,4 @@ To update gravesite attributes, complete the following steps:
 6. Repeat for each gravesite.
 
 7. Save your edits.
+```
