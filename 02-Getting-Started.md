@@ -1,7 +1,7 @@
 Getting started with the Cemetery Data Management QGIS Project.
 ## Understanding Cemetery Data Management
 ```
-Cemetery Data Management can be used to organize foundational cemetery data in ArcGIS. This data can be loaded from existing source data or digitized from existing cemetery maps. 
+Cemetery Data Management can be used to organize foundational cemetery data in QGIS. This data can be loaded from existing source data or digitized from existing cemetery maps. 
 
 Cemeteries are typically subdivided into a series of areas (for example, sections, blocks, lots, and gravesites). Burial and/or ownership information is commonly associated with a given gravesite. 
 
