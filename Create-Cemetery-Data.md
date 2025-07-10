@@ -1,6 +1,7 @@
 # Create Cemetery Data
 ## Cemeteries
 ### Create cemeteries
+```
 To add a new cemetery, complete the following steps:
 
 1. Select the Cemeteries feature template.
@@ -42,7 +43,7 @@ Sunday: Su
 6. Repeat for each cemetery.
 
 7. Save your edits.
-
+```
 
 ## Sections
 ### Create sections
