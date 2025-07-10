@@ -1,5 +1,5 @@
 ## Cemeteries
-Note: Add new cemeteries to the map and update key attributes.
+Add new cemeteries to the map and update key attributes.
 ### Create cemeteries
 ```
 To add a new cemetery, complete the following steps:
