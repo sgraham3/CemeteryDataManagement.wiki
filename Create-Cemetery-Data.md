@@ -1,5 +1,5 @@
-# Create Cemetery Data
 ## Cemeteries
+Note: Add new cemeteries to the map and update key attributes.
 ### Create cemeteries
 ```
 To add a new cemetery, complete the following steps:
@@ -46,6 +46,7 @@ Sunday: Su
 ```
 
 ## Sections
+Add new cemetery sections to the map and update key attributes.
 ### Create sections
 To create cemetery sections, complete the following steps:
 
@@ -86,7 +87,6 @@ To assign sequential section IDs, complete the following steps:
 5. Click the map to end the line and stop sketching. To finish the sketch, double-click or right-click and select Finish Sketch (F2).
 
 6. Save your edits.
-
 
 ## Blocks
 Add new cemetery blocks to the map and update key attributes.
